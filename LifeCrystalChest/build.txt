@@ -1,0 +1,4 @@
+displayName = Life Crystal Chest
+author = cyberzhg
+version = 1.0
+description = A chest that generates one Life Crystal every 5 minutes.

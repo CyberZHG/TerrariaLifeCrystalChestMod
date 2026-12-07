@@ -1,0 +1,8 @@
+Items: {
+	LifeCrystalChestItem: {
+		DisplayName: 生命水晶箱
+		Tooltip: 每隔5分钟就会产出一颗生命水晶。
+	}
+}
+
+Tiles.LifeCrystalChestTile.MapEntry: 生命水晶箱

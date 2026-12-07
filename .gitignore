@@ -1,0 +1,13 @@
+# C#
+bin
+obj
+
+# IDE
+.idea
+.vs
+
+# MacOS
+.DS_Store
+
+# Extracted vanilla sheets (inspection only)
+_vanilla_raw

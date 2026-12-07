@@ -1,0 +1,8 @@
+Items: {
+	LifeCrystalChestItem: {
+		DisplayName: Life Crystal Chest
+		Tooltip: Produces a Life Crystal every 5 minutes.
+	}
+}
+
+Tiles.LifeCrystalChestTile.MapEntry: Life Crystal Chest

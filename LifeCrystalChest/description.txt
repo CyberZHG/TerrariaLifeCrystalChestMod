@@ -1,0 +1,1 @@
+A chest that generates one Life Crystal every 5 minutes of in-game time. One Life Crystal Chest spawns randomly upon world creation, or it can be crafted at a Work Bench using 20 Life Crystals.
